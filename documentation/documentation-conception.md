@@ -2,6 +2,19 @@
 
 Ce document rassemble les conventions de construction de l’Atlas, ses critères documentaires et les contrôles de cohérence effectués au fil de son élaboration. Il complète le mode d’emploi intégré à l’interface et ne constitue pas une validation scientifique externe.
 
+## Référence et archivage
+
+L’Atlas fait l’objet d’un archivage pérenne sur Zenodo. Deux DOI permettent de le référencer :
+
+- **DOI de l’Atlas (toutes versions)** : [10.5281/zenodo.25868589](https://doi.org/10.5281/zenodo.25868589). Cet identifiant désigne l’ensemble des versions archivées de l’Atlas.
+- **DOI de la version 1.0** : [10.5281/zenodo.25868590](https://doi.org/10.5281/zenodo.25868590). Cet identifiant désigne spécifiquement l’archive de la version 1.0, qui rassemble le code source, les données et la documentation.
+
+**Référence bibliographique de la version 1.0 :**
+
+Genty, M. (2026). *Atlas interactif des sciences sociales* (Version 1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25868590
+
+Pour citer une version précise de l’Atlas, utiliser le DOI propre à cette version. L’archivage sur Zenodo ne constitue pas une validation scientifique par les pairs.
+
 ## État de la cartographie et évolutions récentes
 
 Les deux nomenclatures demeurent indépendantes : les traditions intellectuelles décrivent les univers théoriques, tandis que les domaines décrivent les objets de recherche. Les deux répertoires offrent une visualisation **Carte | Blocs** ; les traditions intellectuelles s’ouvrent en carte et les domaines de recherche en blocs. Les recherches, les filtres et les sélections utilisent le même état lors du passage d’une représentation à l’autre.
