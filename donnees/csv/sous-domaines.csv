@@ -1,0 +1,76 @@
+id,groupId,name
+orig,genese,Origines du social
+evol,genese,Évolution biologique et culturelle
+preh,genese,Sociétés préhistoriques
+subs,genese,Modes de subsistance et premières formations sociales
+cultures,cultures,Cultures et représentations collectives
+relig,cultures,Religions et croyances
+lang,cultures,Langage et communication
+arts,cultures,Arts et pratiques culturelles
+mem,cultures,Mémoire collective
+kin,cultures,Parenté et cosmologies
+ident,indiv,Construction de l’identité
+interact,indiv,Interactions sociales
+social,indiv,Socialisation
+cogn,indiv,Cognition et subjectivité
+emo,indiv,Émotions
+devi,indiv,Déviance et normalité sociale
+school,education,Institutions éducatives
+ineqedu,education,Inégalités scolaires
+ped,education,Pédagogies
+didac,education,Didactiques et transmission des savoirs
+devc,education,Développement cognitif
+savoir,education,Rapport au savoir
+train,education,Formation et apprentissages professionnels
+lab,travail,Division et organisation du travail
+prof,travail,Métiers et professions
+org,travail,Bureaucraties et organisations
+mgmt,travail,Management et décision
+orgpow,travail,Pouvoir organisationnel
+orgchg,travail,Changement et innovation organisationnels
+cond,travail,Conditions de travail
+capital,economie,Capitalisme et systèmes économiques
+market,economie,Marchés et institutions économiques
+money,economie,"Monnaie, valeur et échanges"
+cons,economie,Consommation
+gift,economie,Don et réciprocité
+econnet,economie,Réseaux économiques
+commons,economie,Biens communs
+state,politique,État et institutions politiques
+elite,politique,Élites
+demo,politique,Démocratie et citoyenneté
+mobil,politique,Conflits et mobilisations collectives
+power,politique,Pouvoir et gouvernement
+control,politique,Contrôle social
+class,inegalites,Classes et stratification sociale
+repro,inegalites,Mobilité et reproduction
+gender,inegalites,Genre et sexualités
+sex,inegalites,Rapports sociaux de sexe
+race,inegalites,Race et racialisation
+colon,inegalites,Colonisation et colonialité
+intersection,inegalites,Imbrication des rapports de domination
+modern,transform,Modernité et modernisation
+rev,transform,Révolutions et transformations sociales
+develop,transform,Développement et dépendance
+global,transform,Mondialisation
+urban,transform,Urbanisation
+risk,transform,Risques et incertitudes
+speed,transform,Accélération sociale
+know,science,Production des connaissances
+historys,science,Histoire des sciences
+method,science,Épistémologie et méthodes scientifiques
+transknow,science,Circulation des savoirs
+sts,science,Sciences et sociétés
+tech,science,Techniques et innovations
+categor,science,Classifications et catégories
+justice,normes,Justice sociale
+lib,normes,Liberté et autonomie
+recogn,normes,Reconnaissance
+redis,normes,Égalité et redistribution
+resp,normes,Responsabilité
+ethics,normes,Éthique de l’action
+body,living,Corps et pratiques corporelles
+health,living,Santé et souffrance
+med,living,Normes médicales
+nonhum,living,Relations entre humains et non-humains
+env,living,Ressources naturelles et milieux de vie

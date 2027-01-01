@@ -1,0 +1,15 @@
+id,name,color
+polphil,Philosophies sociales et politiques,#8B6B42
+epiphil,Philosophies de la connaissance et de l’interprétation,#72559B
+struct,"Structures, institutions et systèmes",#3D7C94
+inter,Pragmatisme et interactions sociales,#198177
+action,Théories explicatives de l’action,#B26A2E
+histor,"Traditions sociohistoriques, relationnelles et processuelles",#5269AF
+anthro,Traditions anthropologiques et évolutionnaires,#64864B
+eco,Économie politique et théories du développement,#A7791A
+crit,Marxismes et théories critiques,#A84453
+fem,Traditions féministes,#AC507E
+colon,"Pensées anticoloniales, postcoloniales et décoloniales",#826342
+org,Théories des organisations et doctrines managériales,#277DAD
+science,Programmes de sociologie pragmatique et des sciences,#596B77
+edu,Théories de l’éducation et de l’apprentissage,#C36B48

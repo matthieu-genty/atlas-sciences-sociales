@@ -1,0 +1,8 @@
+id,name,contexts
+europe,Europe,"[""Allemagne"",""Autriche"",""Espagne"",""France"",""Grèce"",""Hongrie"",""Italie"",""Norvège"",""Pays-Bas"",""Pologne"",""Roumanie"",""Royaume-Uni"",""Russie"",""Slovénie"",""Suisse"",""Suède""]"
+namerica,Amérique du Nord,"[""Canada"",""États-Unis""]"
+latamerica,Amérique latine et Caraïbes,"[""Amérique latine"",""Argentine"",""Brésil"",""Chili"",""Martinique"",""Pérou""]"
+africa,Afrique et Maghreb,"[""Afrique"",""Afrique de l’Ouest"",""Afrique du Sud"",""Algérie"",""Cameroun"",""Égypte"",""Maghreb""]"
+middleeast,Proche et Moyen-Orient,"[""Palestine""]"
+asia,Asie du Sud et du Sud-Est,"[""Inde"",""Malaisie"",""Singapour""]"
+oceania,Océanie,"[""Australie""]"
